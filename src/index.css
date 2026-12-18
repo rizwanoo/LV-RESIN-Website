@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-midnight: #17191D;
+  --color-titanium: #B9C2CC;
+  --color-cobalt: #245DB2;
+  --color-graphite: #46515D;
+  --color-champagne: #D4B77D;
+  --color-copper: #BD7951;
+  --color-pearl: #F8F7F4;
+  --color-platinum: #D7DBE0;
+  --color-ocean: #135D94;
+  --color-emerald-resin: #0F5E48;
+  --color-violet: #7658AD;
+  --color-aqua: #48B8C9;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F8F7F4;
+    color: #17191D;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Bold 2027 Metallic Gradient Typography Highlights */
+.lv-text-gold-aqua {
+  background: linear-gradient(110deg, #FFE08A 0%, #FFFFFF 48%, #5EEAD4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lv-text-cobalt-violet {
+  background: linear-gradient(110deg, #245DB2 0%, #135D94 52%, #7658AD 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lv-text-emerald-gold {
+  background: linear-gradient(110deg, #0F5E48 0%, #1E7E61 55%, #BD7951 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

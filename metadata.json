@@ -1,0 +1,8 @@
+{
+  "name": "LV RESIN — Luis Villegas",
+  "description": "Custom artistic resin flooring, luxury metallic epoxy floors, garage floor coatings, and residential & commercial interior/exterior painting by Luis Villegas in Denver, Colorado and worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

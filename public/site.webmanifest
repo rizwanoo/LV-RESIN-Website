@@ -1,0 +1,21 @@
+{
+  "name": "LV RESIN — Luis Villegas",
+  "short_name": "LV RESIN",
+  "description": "Custom artistic resin flooring, garage floor coatings, and residential & commercial interior/exterior painting in Denver, Colorado.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17191D",
+  "theme_color": "#17191D",
+  "icons": [
+    {
+      "src": "/assets/images/lv-resin/original-logo/lv-resin-logo-transparent.png",
+      "sizes": "1238x737",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/lv-resin/original-logo/lv-resin-official-logo.jpg",
+      "sizes": "1320x1320",
+      "type": "image/jpeg"
+    }
+  ]
+}
